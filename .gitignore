@@ -1,0 +1,26 @@
+# === 敏感信息（绝对不要提交到 GitHub）===
+.obsidian/plugins/fast-note-sync/data.json
+
+# === Fast Note Sync 本地缓存与日志 ===
+.obsidian/plugins/fast-note-sync/*HashMap.json
+.obsidian/plugins/fast-note-sync/folderSnapshot.json
+.obsidian/plugins/fast-note-sync/*.log
+.obsidian/plugins/fast-note-sync/temp-chunks/
+
+# === Obsidian 窗口布局与设备状态 ===
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/.obsidian/
+
+# === 回收站与系统临时文件 ===
+.trash/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === 多媒体与压缩大文件（建议归档至本地独立归档目录，不放入同步库）===
+*.mp4
+*.wav
+*.m4a
+*.zip

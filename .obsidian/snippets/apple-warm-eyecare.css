@@ -1,0 +1,319 @@
+/* ==========================================================================
+   Apple Warm Eye-Care (苹果风暖色护眼 CSS 片段)
+   兼容主题：Cupertino / Minimal / Obsidian 默认主题
+   支持模式：浅色模式（暖米纸） + 深色模式（暖炭黑）
+   ========================================================================== */
+
+/* ---------- 浅色模式：暖米纸护眼配色 ---------- */
+.theme-light {
+  /* Obsidian 标准变量（Cupertino & 默认主题生效） */
+  --background-primary: #faf6ee;
+  --background-primary-alt: #f5f0e5;
+  --background-secondary: #f2ece0;
+  --background-secondary-alt: #ece5d6;
+  --background-modifier-hover: rgba(120, 100, 70, 0.08);
+  --background-modifier-active-hover: rgba(120, 100, 70, 0.12);
+  --background-modifier-border: #e5ddc9;
+  --background-modifier-border-hover: #d8ceb7;
+  --background-modifier-border-focus: #b8aa8f;
+
+  --text-normal: #2d2a26;
+  --text-muted: #6c665b;
+  --text-faint: #9a9386;
+  --text-selection: rgba(212, 168, 95, 0.28);
+
+  --code-background: #efe9dc;
+  --blockquote-background-color: #f4efe3;
+  --tag-background: rgba(120, 100, 70, 0.08);
+  --tag-background-hover: rgba(120, 100, 70, 0.14);
+
+  --nav-item-background-active: rgba(120, 100, 70, 0.12);
+  --nav-item-color-active: #24211d;
+  --titlebar-background: #f2ece0;
+  --titlebar-background-focused: #f2ece0;
+  --tab-background-active: #faf6ee;
+
+  /* 扩展视觉变量（表格斑马纹、图片阴影、Callout 柔和背景） */
+  --warm-table-stripe: rgba(120, 100, 70, 0.035);
+  --warm-table-hover: rgba(120, 100, 70, 0.065);
+  --warm-image-shadow: 0 4px 16px rgba(60, 48, 30, 0.08), 0 1px 3px rgba(60, 48, 30, 0.06);
+  --warm-callout-bg: rgba(120, 100, 70, 0.04);
+
+  /* Minimal 主题专用变量同步覆盖 */
+  --bg1: #faf6ee;
+  --bg2: #f2ece0;
+  --bg3: #e8e0cf;
+  --ui1: #e5ddc9;
+  --ui2: #d8ceb7;
+  --ui3: #c7bba1;
+  --tx1: #2d2a26;
+  --tx2: #6c665b;
+  --tx3: #9a9386;
+}
+
+/* ---------- 深色模式：暖炭黑低蓝光护眼配色 ---------- */
+.theme-dark {
+  /* Obsidian 标准变量（Cupertino & 默认主题生效） */
+  --background-primary: #1e1d1b;
+  --background-primary-alt: #24221f;
+  --background-secondary: #181715;
+  --background-secondary-alt: #141311;
+  --background-modifier-hover: rgba(235, 220, 195, 0.07);
+  --background-modifier-active-hover: rgba(235, 220, 195, 0.11);
+  --background-modifier-border: #2e2c28;
+  --background-modifier-border-hover: #3d3a34;
+  --background-modifier-border-focus: #5a544a;
+
+  --text-normal: #d8d3c8;
+  --text-muted: #948e82;
+  --text-faint: #68635a;
+  --text-selection: rgba(212, 168, 95, 0.25);
+
+  --code-background: #272522;
+  --blockquote-background-color: #23211e;
+  --tag-background: rgba(235, 220, 195, 0.08);
+  --tag-background-hover: rgba(235, 220, 195, 0.14);
+
+  --nav-item-background-active: rgba(235, 220, 195, 0.11);
+  --nav-item-color-active: #ebe6dc;
+  --titlebar-background: #181715;
+  --titlebar-background-focused: #181715;
+  --tab-background-active: #1e1d1b;
+
+  /* 扩展视觉变量（表格斑马纹、图片阴影、Callout 柔和背景） */
+  --warm-table-stripe: rgba(235, 220, 195, 0.03);
+  --warm-table-hover: rgba(235, 220, 195, 0.06);
+  --warm-image-shadow: 0 4px 18px rgba(0, 0, 0, 0.35), 0 1px 3px rgba(0, 0, 0, 0.25);
+  --warm-callout-bg: rgba(235, 220, 195, 0.035);
+
+  /* Minimal 主题专用变量同步覆盖 */
+  --bg1: #1e1d1b;
+  --bg2: #181715;
+  --bg3: #2a2824;
+  --ui1: #2e2c28;
+  --ui2: #3d3a34;
+  --ui3: #4f4b43;
+  --tx1: #d8d3c8;
+  --tx2: #948e82;
+  --tx3: #68635a;
+}
+
+/* ---------- 跨平台优雅字体栈与长文阅读舒适度 ---------- */
+body {
+  --font-interface-theme: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "HarmonyOS Sans SC", "MiSans", "Source Han Sans SC", "Noto Sans CJK SC", "Segoe UI", "Microsoft YaHei UI", "Helvetica Neue", sans-serif;
+  --font-text-theme: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "HarmonyOS Sans SC", "MiSans", "Source Han Sans SC", "Noto Sans CJK SC", "Segoe UI", "Microsoft YaHei UI", sans-serif;
+  --font-monospace-theme: "JetBrains Mono", "Cascadia Code", "SF Mono", ui-monospace, Menlo, Monaco, "Consolas", monospace;
+
+  --line-height-normal: 1.75;
+  --p-spacing: 1.15rem;
+  --file-line-width: 760px;
+
+  --radius-s: 6px;
+  --radius-m: 8px;
+  --radius-l: 12px;
+
+  /* Properties 区域紧凑变量 */
+  --metadata-gap: 2px;
+  --metadata-padding: 8px 12px;
+  --metadata-property-padding: 2px 0;
+  --metadata-label-font-size: 0.84rem;
+  --metadata-input-font-size: 0.85rem;
+}
+
+/* 左侧目录项圆角与呼吸感（贴近 macOS 访达 / 备忘录） */
+.nav-file-title,
+.nav-folder-title {
+  border-radius: 7px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  transition: background-color 0.12s ease;
+}
+
+/* 标题字重更克制、层级更清爽 */
+.markdown-rendered h1,
+.cm-header-1 {
+  font-weight: 650;
+  letter-spacing: -0.015em;
+}
+
+.markdown-rendered h2,
+.cm-header-2 {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+/* ---------- 柔和紧凑的 Properties（Frontmatter）区 ---------- */
+.metadata-container {
+  background-color: var(--background-primary-alt);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  padding: 6px 12px;
+  margin-bottom: 1.15rem;
+  opacity: 0.92;
+  transition: opacity 0.15s ease, border-color 0.15s ease;
+}
+
+.metadata-container:hover,
+.metadata-container:focus-within {
+  opacity: 1;
+  border-color: var(--background-modifier-border-hover);
+}
+
+.metadata-properties-heading {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+  padding-top: 0;
+  padding-bottom: 2px;
+}
+
+.metadata-property {
+  min-height: 26px;
+}
+
+.metadata-property-key {
+  color: var(--text-muted);
+}
+
+/* ---------- 宽表格优化（圆角外框、柔和表头与斑马纹、防挤压横滚） ---------- */
+.markdown-rendered .el-table,
+.markdown-preview-view .el-table {
+  overflow-x: auto;
+  margin: 1.2rem 0;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+}
+
+.markdown-rendered table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+  font-size: 0.93em;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.markdown-rendered th {
+  background-color: var(--background-secondary);
+  color: var(--text-normal);
+  font-weight: 600;
+  text-align: left;
+  padding: 9px 13px;
+  border-bottom: 1px solid var(--background-modifier-border-hover);
+  border-inline-end: 1px solid var(--background-modifier-border);
+  white-space: nowrap;
+}
+
+.markdown-rendered td {
+  padding: 8px 13px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  border-inline-end: 1px solid var(--background-modifier-border);
+  vertical-align: top;
+}
+
+.markdown-rendered th:last-child,
+.markdown-rendered td:last-child {
+  border-inline-end: none;
+}
+
+.markdown-rendered tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.markdown-rendered tbody tr:nth-child(even) {
+  background-color: var(--warm-table-stripe);
+}
+
+.markdown-rendered tbody tr:hover {
+  background-color: var(--warm-table-hover);
+}
+
+/* Live Preview 表格容器同步柔和化 */
+.cm-table-widget .table-wrapper {
+  overflow-x: auto;
+  border-radius: var(--radius-m);
+}
+
+/* ---------- 图片与 Mermaid 图表优化 ---------- */
+.markdown-rendered img:not(.emoji),
+.markdown-preview-view img:not(.emoji),
+.cm-content img:not(.emoji) {
+  display: block;
+  margin: 1.2rem auto;
+  border-radius: 8px;
+  box-shadow: var(--warm-image-shadow);
+  max-height: 75vh;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.markdown-rendered .mermaid,
+.markdown-preview-view .mermaid,
+.cm-preview-code-block .mermaid {
+  display: flex;
+  justify-content: center;
+  margin: 1.5rem auto;
+  padding: 12px 8px;
+  overflow-x: auto;
+  border-radius: var(--radius-m);
+}
+
+.markdown-rendered .mermaid svg,
+.markdown-preview-view .mermaid svg,
+.cm-preview-code-block .mermaid svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- Callout 与引用块精修（兼顾浅色与深色模式） ---------- */
+.markdown-rendered blockquote {
+  background-color: var(--blockquote-background-color);
+  border-inline-start: 3px solid var(--background-modifier-border-focus);
+  border-radius: 0 var(--radius-m) var(--radius-m) 0;
+  padding: 10px 16px;
+  margin: 1.1rem 0;
+  color: var(--text-normal);
+}
+
+.callout {
+  border-radius: var(--radius-m);
+  border: 1px solid var(--background-modifier-border);
+  border-inline-start: 3.5px solid rgba(var(--callout-color), 0.78);
+  background-color: var(--warm-callout-bg);
+  padding: 12px 16px;
+  margin: 1.15rem 0;
+}
+
+.callout-title {
+  font-weight: 600;
+  gap: 8px;
+  line-height: 1.45;
+}
+
+.callout-content {
+  margin-top: 6px;
+}
+
+.callout-content > :first-child {
+  margin-top: 0;
+}
+
+.callout-content > :last-child {
+  margin-bottom: 0;
+}
+
+/* 行内代码微圆角 */
+.markdown-rendered :not(pre) > code,
+.cm-s-obsidian span.cm-inline-code {
+  border-radius: 5px;
+  padding: 0.12em 0.36em;
+}
+
+/* 滚动条极简隐藏感 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+}

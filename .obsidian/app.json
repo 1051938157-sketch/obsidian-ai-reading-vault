@@ -1,0 +1,19 @@
+{
+  "mobileToolbarButtons": [
+    "editor:attach-file",
+    "editor:insert-footnote",
+    "editor:insert-wikilink",
+    "editor:undo",
+    "editor:redo",
+    "editor:block-keyboard",
+    "editor:contextual-options"
+  ],
+  "attachmentFolderPath": "附件",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "收件箱",
+  "showInlineTitle": false,
+  "readableLineLength": true,
+  "foldHeading": true,
+  "foldIndent": true,
+  "propertiesInDocument": "visible"
+}

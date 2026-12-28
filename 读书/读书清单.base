@@ -1,0 +1,87 @@
+filters:
+  and:
+    - file.inFolder("读书")
+    - file.ext == "md"
+properties:
+  file.name:
+    displayName: 书名
+  note.作者:
+    displayName: 作者
+  note.状态:
+    displayName: 状态
+  note.进度:
+    displayName: 进度
+  note.评分:
+    displayName: 评分
+  note.开始日期:
+    displayName: 开始日期
+  note.完读日期:
+    displayName: 完读日期
+views:
+  - type: table
+    name: 读书表格
+    order:
+      - file.name
+      - 作者
+      - 状态
+      - 进度
+      - 评分
+      - 开始日期
+      - 完读日期
+    sort:
+      - property: 完读日期
+        direction: DESC
+      - property: 开始日期
+        direction: DESC
+      - property: 状态
+        direction: ASC
+  - type: table
+    name: 在读书单
+    filters:
+      and:
+        - note.状态 == "在读"
+    order:
+      - file.name
+      - 作者
+      - 进度
+      - 开始日期
+      - 评分
+    sort:
+      - property: 开始日期
+        direction: DESC
+  - type: table
+    name: 已完成书单
+    filters:
+      and:
+        - note.状态 == "已读"
+    order:
+      - file.name
+      - 作者
+      - 完读日期
+      - 开始日期
+      - 评分
+      - 进度
+    sort:
+      - property: 完读日期
+        direction: DESC
+  - type: kanban
+    name: 阅读进度看板
+    groupBy:
+      property: 状态
+      direction: ASC
+    groupOrder:
+      - 想读
+      - 在读
+      - 已读
+      - 弃读
+      - 
+    order:
+      - file.name
+      - 作者
+      - 进度
+      - 评分
+      - 开始日期
+      - 完读日期
+    sort:
+      - property: 评分
+        direction: DESC

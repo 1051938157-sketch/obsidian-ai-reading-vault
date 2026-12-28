@@ -1,0 +1,9 @@
+{
+  "id": "chapter-auto-read",
+  "name": "Chapter Auto Read",
+  "version": "1.2.1",
+  "minAppVersion": "1.4.0",
+  "description": "点击「下一章」自动将当前章标为已读并记录已读日期、自动关联到当日日记，同步更新「继续阅读」、进度计数、完读日期与整本书状态。",
+  "author": "local",
+  "isDesktopOnly": false
+}

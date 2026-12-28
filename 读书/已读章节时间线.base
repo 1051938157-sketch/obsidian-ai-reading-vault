@@ -1,0 +1,51 @@
+filters:
+  and:
+    - file.inFolder("raw")
+    - file.ext == "md"
+    - file.name != "00-阅读导航与进度.md"
+    - note.已读 == true
+properties:
+  note.已读日期:
+    displayName: 已读日期
+  note.已读日记:
+    displayName: 关联日记
+  note.书名:
+    displayName: 书名
+  note.卷:
+    displayName: 卷
+  note.序号:
+    displayName: 序号
+  file.name:
+    displayName: 章节
+views:
+  - type: table
+    name: 按日期时间线
+    order:
+      - 已读日期
+      - 已读日记
+      - 书名
+      - 卷
+      - 序号
+      - file.name
+    sort:
+      - property: 已读日期
+        direction: DESC
+      - property: 书名
+        direction: ASC
+      - property: 序号
+        direction: DESC
+    limit: 50
+  - type: table
+    name: 按书名查看
+    order:
+      - 书名
+      - 序号
+      - file.name
+      - 已读日期
+      - 已读日记
+    sort:
+      - property: 书名
+        direction: ASC
+      - property: 序号
+        direction: DESC
+    limit: 100
